@@ -35,6 +35,13 @@ header.site-header {
   margin: 0 0 0.25rem;
 }
 
+.site-header .pronouns {
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--muted);
+  margin-left: 0.4rem;
+}
+
 .site-header .title {
   color: var(--muted);
   margin: 0 0 1rem;
