@@ -36,7 +36,6 @@ header.site-header {
 }
 
 .site-header .pronouns {
-  font-size: 1rem;
   font-weight: 400;
   color: var(--muted);
   margin-left: 0.4rem;
